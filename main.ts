@@ -1,2 +1,3 @@
-const fs=require("fs"),e=process.env,i=e.MAKEFUN_INPUT_DIR||"/input",o=e.MAKEFUN_OUTPUT_DIR||"/output",n=fs.readdirSync(i)[0],t=fs.readFileSync(i+"/"+n)+"";
-fs.writeFileSync(o+"/"+n.slice(0,-3)+".out",t.split("\n").map(l=>[...l].reverse().join("")).join("\n")+(t.endsWith("\n")||!t?"":"\n"));
+import fs from 'fs';
+const a=process.env.MAKEFUN_INPUT_DIR??'/input',b=process.env.MAKEFUN_OUTPUT_DIR??'/output',c=fs.readdirSync(a)[0],d=fs.readFileSync(a+'/'+c)+'';
+fs.writeFileSync(b+'/'+c.slice(0,-3)+'.out',d.split('\n').map(e=>[...e].reverse().join('')).join('\n')+(d.endsWith('\n')||!d?'':'\n'));
